@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1759349236 source:c:\users\omar\documents\codeblock_ws\ordenarrecursivamente\main.cpp
+	<iostream>
+	<cstdlib>
+	<ctime>
+	<assert.h>
+	<ctime>
+
